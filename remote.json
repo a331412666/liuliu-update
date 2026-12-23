@@ -2,16 +2,20 @@
   "app": "六六box",
   "applicationId": "liuliu.ys",
   "package": "liuliu.ys",
-  "version": "1.6.1",
-  "versionName": "1.6.1",
-  "versionCode": 1006001,
-  "tag": "1.6.1",
+  "version": "1.6.2",
+  "versionName": "1.6.2",
+  "versionCode": 1006002,
+  "tag": "1.6.2",
   "repo": "a331412666/liuliu-update",
-  "asset_name": "liuliu-1.6.1-universal-release.apk",
-  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.1/liuliu-1.6.1-universal-release.apk",
-  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/929665432",
-  "sha256": "11e06702c7c616305454d57a04ce193dfa128cde25e7d717a42c1395f0fe09b0",
+  "asset_name": "liuliu-1.6.2-universal-release.apk",
+  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.2/liuliu-1.6.2-universal-release.apk",
+  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/929758704",
+  "sha256": "03940d1c3180e8d309a4e41f35a3189d3be0bf06bcdbd7e55454344b518f1774",
   "size": 170500951,
-  "abi": ["arm64-v8a", "armeabi-v7a"],
-  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.1"
+  "abi": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.2",
+  "announcement": "六六box 1.6.2 更新：新增启动自动检查版本更新与公告提示；包名 liuliu.ys，versionCode 1006002，大小 170500951 字节，SHA-256 03940d1c3180e8d309a4e41f35a3189d3be0bf06bcdbd7e55454344b518f1774"
 }
