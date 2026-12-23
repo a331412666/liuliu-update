@@ -1,0 +1,17 @@
+{
+  "app": "六六box",
+  "applicationId": "liuliu.ys",
+  "package": "liuliu.ys",
+  "version": "1.6.0",
+  "versionName": "1.6.0",
+  "versionCode": 1006000,
+  "tag": "1.6.0",
+  "repo": "a331412666/liuliu-update",
+  "asset_name": "liuliu-1.6.0-universal-release.apk",
+  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.0/liuliu-1.6.0-universal-release.apk",
+  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/929400607",
+  "sha256": "ba1556ec96e92d91d7a65acbfec964e15317b85ee51041a317769f88cacc0a26",
+  "size": 170480471,
+  "abi": ["arm64-v8a", "armeabi-v7a"],
+  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.0"
+}
