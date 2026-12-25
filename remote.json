@@ -2,20 +2,20 @@
   "app": "六六box",
   "applicationId": "liuliu.ys",
   "package": "liuliu.ys",
-  "version": "1.6.4",
-  "versionName": "1.6.4",
-  "versionCode": 1006004,
-  "tag": "1.6.4",
+  "version": "1.6.5",
+  "versionName": "1.6.5",
+  "versionCode": 1006005,
+  "tag": "1.6.5",
   "repo": "a331412666/liuliu-update",
-  "asset_name": "liuliu-1.6.4-universal-release.apk",
-  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.4/liuliu-1.6.4-universal-release.apk",
-  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/938171045",
-  "sha256": "67fa3d83e57d41f940e42ca986be7e6e7f9d32b75846fb99f5c6f0dcedd83b9f",
+  "asset_name": "liuliu-1.6.5-universal-release.apk",
+  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.5/liuliu-1.6.5-universal-release.apk",
+  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/938527412",
+  "sha256": "728dacc94c0294747621c1a2535c62d826e0c18fcd9bd8c5cfa97915fc5d530c",
   "size": 170505047,
   "abi": [
     "arm64-v8a",
     "armeabi-v7a"
   ],
-  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.4",
-  "announcement": "六六box 1.6.4 更新：新增首页跑马灯公告（读取订阅配置 notice 字段并滚动展示）；包名 liuliu.ys，versionCode 1006004，大小 170505047 字节，SHA-256 67fa3d83e57d41f940e42ca986be7e6e7f9d32b75846fb99f5c6f0dcedd83b9f"
+  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.5",
+  "announcement": "六六box 1.6.5 更新：跑马灯公告改为屏幕正中悬浮滚动条（读取订阅配置 notice 字段，三条首页分支统一显示），点击可收起；包名 liuliu.ys，versionCode 1006005，大小 170505047 字节，SHA-256 728dacc94c0294747621c1a2535c62d826e0c18fcd9bd8c5cfa97915fc5d530c"
 }
