@@ -2,20 +2,20 @@
   "app": "六六box",
   "applicationId": "liuliu.ys",
   "package": "liuliu.ys",
-  "version": "1.6.3",
-  "versionName": "1.6.3",
-  "versionCode": 1006003,
-  "tag": "1.6.3",
+  "version": "1.6.4",
+  "versionName": "1.6.4",
+  "versionCode": 1006004,
+  "tag": "1.6.4",
   "repo": "a331412666/liuliu-update",
-  "asset_name": "liuliu-1.6.3-universal-release.apk",
-  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.3/liuliu-1.6.3-universal-release.apk",
-  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/932359625",
-  "sha256": "9febfbdec769700ef7cd90ca538014c31570e83e7db08d41abb6228881a64f2d",
-  "size": 170500951,
+  "asset_name": "liuliu-1.6.4-universal-release.apk",
+  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.4/liuliu-1.6.4-universal-release.apk",
+  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/938171045",
+  "sha256": "67fa3d83e57d41f940e42ca986be7e6e7f9d32b75846fb99f5c6f0dcedd83b9f",
+  "size": 170505047,
   "abi": [
     "arm64-v8a",
     "armeabi-v7a"
   ],
-  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.3",
-  "announcement": "六六box 1.6.3 更新：优化视频封面加载（列表封面去子组合与淡入动画、占位更轻量、列表稳定 key、亮度采样与内存缓存调优）；包名 liuliu.ys，versionCode 1006003，大小 170500951 字节，SHA-256 9febfbdec769700ef7cd90ca538014c31570e83e7db08d41abb6228881a64f2d"
+  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.4",
+  "announcement": "六六box 1.6.4 更新：新增首页跑马灯公告（读取订阅配置 notice 字段并滚动展示）；包名 liuliu.ys，versionCode 1006004，大小 170505047 字节，SHA-256 67fa3d83e57d41f940e42ca986be7e6e7f9d32b75846fb99f5c6f0dcedd83b9f"
 }
