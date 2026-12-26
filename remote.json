@@ -2,20 +2,20 @@
   "app": "六六box",
   "applicationId": "liuliu.ys",
   "package": "liuliu.ys",
-  "version": "1.6.5",
-  "versionName": "1.6.5",
-  "versionCode": 1006005,
-  "tag": "1.6.5",
+  "version": "1.6.9",
+  "versionName": "1.6.9",
+  "versionCode": 1006009,
+  "tag": "1.6.9",
   "repo": "a331412666/liuliu-update",
-  "asset_name": "liuliu-1.6.5-universal-release.apk",
-  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.5/liuliu-1.6.5-universal-release.apk",
-  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/938527412",
-  "sha256": "728dacc94c0294747621c1a2535c62d826e0c18fcd9bd8c5cfa97915fc5d530c",
-  "size": 170505047,
+  "asset_name": "liuliu-1.6.9-universal-release.apk",
+  "asset_url": "https://github.com/a331412666/liuliu-update/releases/download/1.6.9/liuliu-1.6.9-universal-release.apk",
+  "api_asset_url": "https://api.github.com/repos/a331412666/liuliu-update/releases/assets/948370951",
+  "sha256": "71c58e2f88aa63fd981b0723771a1419622e1909da0f04fce165f423fcbad620",
+  "size": 169841495,
   "abi": [
     "arm64-v8a",
     "armeabi-v7a"
   ],
-  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.5",
-  "announcement": "六六box 1.6.5 更新：跑马灯公告改为屏幕正中悬浮滚动条（读取订阅配置 notice 字段，三条首页分支统一显示），点击可收起；包名 liuliu.ys，versionCode 1006005，大小 170505047 字节，SHA-256 728dacc94c0294747621c1a2535c62d826e0c18fcd9bd8c5cfa97915fc5d530c"
+  "release_url": "https://github.com/a331412666/liuliu-update/releases/tag/1.6.9",
+  "announcement": "六六box 1.6.9 更新（含 1.6.6~1.6.9）：移除 TMDB 数据源（详情页/首页/短剧不再请求 api.themoviedb.org，修复 DNS 污染导致的 10 秒卡顿，设置页移除 TMDB 配置入口）；移除短剧推荐入口；移除文件浏览器入口；首页悬浮公告改为静态显示不再滚动（最多两行，超出省略），点击可收起；包名 liuliu.ys，versionCode 1006009，大小 169841495 字节，SHA-256 71c58e2f88aa63fd981b0723771a1419622e1909da0f04fce165f423fcbad620"
 }
