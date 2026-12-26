@@ -1,1 +1,1 @@
-728dacc94c0294747621c1a2535c62d826e0c18fcd9bd8c5cfa97915fc5d530c  liuliu-1.6.5-universal-release.apk
+71c58e2f88aa63fd981b0723771a1419622e1909da0f04fce165f423fcbad620  liuliu-1.6.9-universal-release.apk
